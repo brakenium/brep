@@ -56,9 +56,7 @@ fn search(text: &str, pattern: &str) -> Option<Vec<String>> {
 
     while char_index < text_length {
         let mut still_matching = true;
-
         let mut pattern_index = 0;
-
         let mut matched_pattern = String::new();
 
         while still_matching && pattern_index < pattern_length {
